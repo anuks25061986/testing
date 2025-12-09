@@ -8,7 +8,7 @@ import io.cucumber.java.en.When;
 public class PostSteps {
     @Given("User should be logged in and should be present on his wall")
     public void userShouldBeLoggedInAndShouldBePresentOnHisWall() {
-//        System.out.println("User is logged in");
+  System.out.println("User should be logged in and should be present on his wall of china");
     }
 
     @When("I type the message in the text box")
